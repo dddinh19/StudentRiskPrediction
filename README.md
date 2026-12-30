@@ -28,6 +28,8 @@ The lower cutoff caught 413 additional cases and generated 574 additional false 
 Use Python 3.12. The pinned packages match the environment used to replay the selected model.
 
 ~~~bash
+git clone https://github.com/dddinh19/StudentRiskPrediction.git
+cd StudentRiskPrediction
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
